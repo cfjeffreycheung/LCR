@@ -7,3 +7,4 @@ tmp/
 uv.lock
 lcr-env
 .venv
+live_*
